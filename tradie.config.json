@@ -1,0 +1,102 @@
+{
+  "name": "Blue Mountains Plumbing",
+  "slug": "blue-mountains-plumbing",
+  "tagline": "Reliable Plumbing in the Blue Mountains & Greater Western Sydney",
+  "phone": "0412 345 678",
+  "email": "info@bluemountainsplumbing.com.au",
+  "address": "12 Main Street",
+  "suburb": "Katoomba",
+  "state": "NSW",
+  "postcode": "2780",
+  "tradeType": "plumber",
+  "services": [
+    {
+      "name": "Emergency Repairs",
+      "description": "Burst pipes, blocked drains, leaking taps — we respond fast to plumbing emergencies 7 days a week. No call-out fee on weekdays.",
+      "icon": "wrench"
+    },
+    {
+      "name": "Hot Water Systems",
+      "description": "Supply, installation, and servicing of all hot water system brands. Gas, electric, and solar options available with same-day quotes.",
+      "icon": "droplets"
+    },
+    {
+      "name": "Blocked Drains",
+      "description": "CCTV drain inspection and high-pressure jetting to clear stubborn blockages fast. We find the cause, not just the symptom.",
+      "icon": "layers"
+    },
+    {
+      "name": "Bathroom Renovations",
+      "description": "Complete bathroom plumbing fit-outs for new builds and renovations. We work with your builder or manage the full project.",
+      "icon": "home"
+    },
+    {
+      "name": "Gas Fitting",
+      "description": "Licensed gas fitting for appliances, outdoor BBQs, fire pits, and new gas lines. All work certified and compliant.",
+      "icon": "flame"
+    },
+    {
+      "name": "Leak Detection",
+      "description": "Non-invasive leak detection using the latest technology — we find hidden leaks without tearing up your walls or floors.",
+      "icon": "drill"
+    }
+  ],
+  "hours": {
+    "weekdays": "7:00am – 5:00pm",
+    "saturday": "8:00am – 12:00pm",
+    "sunday": "Emergency calls only"
+  },
+  "bio": "Blue Mountains Plumbing has been serving the Blue Mountains and Greater Western Sydney since 2009. Founded by local plumber Dave Harris, our team of licensed plumbers takes pride in delivering honest, high-quality work at fair prices.\n\nWe believe in doing the job right the first time. That means turning up on time, explaining what needs to be done in plain English, and leaving your home cleaner than we found it. No upselling, no hidden fees — just straight talk and solid craftsmanship.\n\nAs a local business, we understand the unique plumbing challenges that come with mountain conditions — from old heritage homes to the freeze-thaw cycles that stress pipes over winter. We've seen it all and fixed it all.",
+  "faq": [
+    {
+      "q": "Do you offer after-hours emergency plumbing?",
+      "a": "Yes, we're available for genuine plumbing emergencies outside business hours. Call us and we'll assess the situation. Emergency call-out fees apply outside standard hours."
+    },
+    {
+      "q": "How quickly can you come out?",
+      "a": "For standard jobs, we usually offer next-day or same-week bookings. For genuine emergencies such as burst pipes or flooding, we aim to be on-site within 2 hours."
+    },
+    {
+      "q": "Do you provide written quotes?",
+      "a": "Absolutely. All quotes are provided in writing before any work begins. We don't start work without your sign-off, so there are no nasty surprises."
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. We hold a current NSW plumbing licence and carry full public liability and workers compensation insurance. We're happy to provide proof on request."
+    },
+    {
+      "q": "What areas do you service?",
+      "a": "We service all Blue Mountains suburbs including Katoomba, Leura, Wentworth Falls, Blackheath, Springwood, and Hazelbrook, as well as Penrith and parts of Greater Western Sydney."
+    },
+    {
+      "q": "Do you fix all brands of hot water systems?",
+      "a": "Yes, we work on all major brands including Rheem, Rinnai, Dux, Bosch, and Thermann. We can also advise on whether a repair or replacement is more cost-effective for older units."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah M.",
+      "suburb": "Katoomba",
+      "text": "Dave and his team were fantastic. Burst pipe on a Sunday night and they were here within the hour. Couldn't recommend them more highly — professional, friendly and fairly priced.",
+      "rating": 5
+    },
+    {
+      "name": "Tom R.",
+      "suburb": "Leura",
+      "text": "Used Blue Mountains Plumbing for a full bathroom renovation. Excellent work, kept to the timeline, and the communication throughout was great. Will definitely use again.",
+      "rating": 5
+    },
+    {
+      "name": "Jen K.",
+      "suburb": "Wentworth Falls",
+      "text": "Had a mystery leak that two other plumbers couldn't find. These guys located it in under an hour with their detection equipment. Saved me a fortune in potential damage.",
+      "rating": 5
+    }
+  ],
+  "yearsInBusiness": 15,
+  "licenseNumber": "NSW PL 123456",
+  "domain": "bluemountainsplumbing.com.au",
+  "formspreeId": "REPLACE_WITH_FORM_ID",
+  "metaTitle": "Blue Mountains Plumbing — Katoomba Plumber | Emergency & Installations",
+  "metaDescription": "Blue Mountains Plumbing — trusted local plumbers serving Katoomba, Leura, Springwood & Greater Western Sydney since 2009. Emergency callouts, hot water, blocked drains & more. Call 0412 345 678."
+}
